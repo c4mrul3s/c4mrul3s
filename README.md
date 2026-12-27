@@ -1,16 +1,19 @@
-## Hi there 👋
 
-<!--
-**c4mrul3s/c4mrul3s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<img width="1280" height="254" alt="image" src="https://github.com/user-attachments/assets/5061d5e2-97a9-4032-b709-c1a218ba3816" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center"> 
+⠀   ꣑𝛠   hi i'm cam..    ˖   
+ </p>
+ <p align="center"> 
+ <img width="320" height="425" alt="image" src="https://github.com/user-attachments/assets/2435e0b3-6829-4951-8de8-6fcbe5e3311a" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+   
+ <p align="center"> 
+ <sub> profile by cool gfie @amidaIa
+
+   
+<p align="center">
+<img width="1280" height="254" alt="image" src="https://github.com/user-attachments/assets/5061d5e2-97a9-4032-b709-c1a218ba3816" />
+</p>
